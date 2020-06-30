@@ -8,6 +8,7 @@ on post-fs-data
     write /proc/sys/vm/stat_interval 2
     write /proc/sys/vm/overcommit_memory 2
     write /proc/sys/vm/overcommit_ratio 100
+    write /proc/sys/vm/vfs_cache_pressure 200
 
 on property:sys.boot_completed=1
     swapon_all /vendor/etc/fstab.mt6765
