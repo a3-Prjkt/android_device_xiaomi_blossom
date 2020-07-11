@@ -7,6 +7,8 @@ on post-fs-data
     write /sys/kernel/mm/swap/vma_ra_enabled false
     write /proc/sys/vm/dirty_writeback_centisecs 300
     write /proc/sys/vm/stat_interval 2
+    write /proc/sys/vm/overcommit_memory 2
+    write /proc/sys/vm/overcommit_ratio 100
 
 on property:sys.boot_completed=1
     swapon_all /vendor/etc/fstab.mt6765
