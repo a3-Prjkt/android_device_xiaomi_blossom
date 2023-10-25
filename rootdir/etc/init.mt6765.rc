@@ -795,7 +795,7 @@ on init
 on early-init
     stop statsd
 
-service charger /system/bin/charger
+service vendor.charger /system/bin/charger
     class charger
     user system
     group system graphics wakelock input
