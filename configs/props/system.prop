@@ -10,6 +10,9 @@ Build.BRAND=MTK
 # Camera
 ro.camera.sound.forced=0
 
+# Charger
+ro.charger.enable_suspend=true
+
 # Dalvik
 pm.dexopt.install=speed-profile
 pm.dexopt.bg-dexopt=speed-profile
