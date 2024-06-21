@@ -182,9 +182,6 @@ DEVICE_MATRIX_FILE += $(DEVICE_PATH)/configs/vintf/compatibility_matrix.xml
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/configs/vintf/manifest.xml
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += $(DEVICE_PATH)/framework_compatibility_matrix.xml
 
-# VNDK
-BOARD_VNDK_VERSION := current
-
 # Wi-Fi
 WIFI_HIDL_FEATURE_DUAL_INTERFACE := true
 
