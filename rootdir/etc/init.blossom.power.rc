@@ -75,3 +75,6 @@ on property:sys.boot_completed=1
     # TCP settings
     write /proc/sys/net/ipv4/tcp_ecn 1
     write /proc/sys/net/ipv4/tcp_fastopen 3
+
+    # reconfig lmkd props
+    setprop lmkd.reinit 1
