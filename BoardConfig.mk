@@ -66,6 +66,10 @@ TARGET_PREBUILT_DTB := $(DEVICE_PATH)-kernel/dtb.img # for mkbootimg only
 BOARD_PREBUILT_DTBOIMAGE := $(DEVICE_PATH)-kernel/dtbo.img # automatically copied
 TARGET_FORCE_PREBUILT_KERNEL := true # dont really build with our imcomplete "source"
 
+# VINTF kernel requirement bypass for prebuilt kernel
+BOARD_KERNEL_CONFIG_FILE := $(DEVICE_PATH)-kernel/board_kernel_config.txt # bypass extract_kernel.py
+BOARD_KERNEL_VERSION := 4.19.127
+
 # Bootloader
 BOARD_BOOT_HEADER_VERSION := 2
 BOARD_KERNEL_BASE := 0x40078000
