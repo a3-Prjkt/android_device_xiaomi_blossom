@@ -12,7 +12,7 @@ PRODUCT_BUILD_SUPER_PARTITION := false
 $(call inherit-product, $(SRC_TARGET_DIR)/product/developer_gsi_keys.mk)
 
 # Properties
-include $(LOCAL_PATH)/vendor_logtag.mk
+include $(LOCAL_PATH)/configs/props/vendor_logtag.mk
 
 # Flatten APEXs for performance
 OVERRIDE_TARGET_FLATTEN_APEX := true
@@ -420,7 +420,7 @@ PRODUCT_PACKAGES += \
 
 # Additional native libraries
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/public.libraries.vendor.txt:$(TARGET_COPY_OUT_VENDOR)/etc/public.libraries.txt
+    $(LOCAL_PATH)/configs/public.libraries.txt:$(TARGET_COPY_OUT_VENDOR)/etc/public.libraries.txt
 
 # Always preopt extracted APKs to prevent extracting out of the APK
 # for gms modules.
@@ -468,7 +468,7 @@ PRODUCT_PROPERTY_OVERRIDES += \
 
 # Seccomp
 PRODUCT_COPY_FILES += \
-    $(call find-copy-subdir-files,*,$(LOCAL_PATH)/seccomp/,$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy)
+    $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/seccomp/,$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy)
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
@@ -479,13 +479,13 @@ PRODUCT_SOONG_NAMESPACES += \
 
 # Runtime Resource Overlays
 PRODUCT_PACKAGES += \
-    CarrierConfigOverlayBlossom \
-    DialerOverlayBlossom \
-    FrameworksResOverlayBlossom \
-    SettingsOverlayBlossom \
-    SystemUIOverlayBlossom \
-    TelephonyOverlayBlossom \
-    WifiResOverlayBlossom
+    CarrierConfig \
+    Dialer \
+    FrameworksRes \
+    Settings \
+    SystemUI \
+    Telephony \
+    WifiRes
 
 # Shipping API Level
 PRODUCT_SHIPPING_API_LEVEL := 29

@@ -1,5 +1,5 @@
 runtime_resource_overlay {
-    name: "WifiResOverlayBlossom",
+    name: "WifiRes",
     theme: "WifiResOverlay",
     certificate: "platform",
     sdk_version: "current",

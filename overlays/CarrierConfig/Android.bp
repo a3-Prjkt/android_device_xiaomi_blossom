@@ -1,6 +1,6 @@
 runtime_resource_overlay {
-    name: "FrameworksResOverlayBlossom",
+    name: "CarrierConfig",
     sdk_version: "current",
-    resource_dirs: ["res"],
     vendor: true,
+    aaptflags: ["--keep-raw-values"]
 }
