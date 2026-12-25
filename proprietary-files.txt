@@ -60,7 +60,6 @@ vendor/firmware/Conf_MultipleTest_ab.ini
 
 # Power
 vendor/etc/fstb.cfg
-vendor/lib/hw/power.default.so
 vendor/lib/hw/vendor.mediatek.hardware.mtkpower@1.1-impl.so
 vendor/lib/libpowerhal.so
 vendor/lib/libpowerhalwrap_vendor.so
@@ -415,17 +414,14 @@ vendor/lib/libjpeg-alpha_vendor.so
 vendor/lib/libmhalImageCodec.so
 vendor/lib/libmp4enc_sa.ca7.so
 vendor/lib/libmp4enc_xa.ca7.so
-vendor/lib/libopus.so
 vendor/lib/libstagefrighthw.so
 vendor/lib/libthha.so
 vendor/lib/libvc1dec_sa.ca7.so
 vendor/lib/libvcodec_oal.so
 vendor/lib/libvcodec_utility.so
 vendor/lib/libvcodecdrv.so
-vendor/lib/libvorbisidec.so
 vendor/lib/libvp8dec_sa.ca7.so
 vendor/lib/libvp9dec_sa.ca7.so
-vendor/lib/libvpx.so
 vendor/lib/vendor.mediatek.hardware.mtkcodecservice@1.1.so
 
 # Graphics
@@ -965,7 +961,6 @@ vendor/lib64/libaedv.so
 vendor/lib64/libladder.so
 
 # Configstore
-vendor/lib/libhwminijail.so
 
 # UDF (Userspace debugging framework)
 vendor/lib/libudf.so

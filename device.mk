@@ -468,3 +468,14 @@ PRODUCT_SHIPPING_API_LEVEL := 29
 
 # Inherit the proprietary files
 $(call inherit-product, vendor/xiaomi/blossom/blossom-vendor.mk)
+
+# handheld_vendor.mk adds power.default to PRODUCT_PACKAGES, but blossom
+# uses the MediaTek power HAL (vendor.mediatek.hardware.mtkpower) from
+# proprietary blobs. The AOSP power.default stub is not needed, and its
+# Soong install rule conflicts with the proprietary copy rule.
+PRODUCT_PACKAGES := $(filter-out power.default,$(PRODUCT_PACKAGES))
+
+# blossom ships vendor.focaltech.fingerprint@1.0-service from proprietary
+# blobs; the AOSP android.hardware.biometrics.fingerprint@2.1 default
+# service is not used on this device.
+PRODUCT_PACKAGES := $(filter-out android.hardware.biometrics.fingerprint@2.1-service,$(PRODUCT_PACKAGES))
