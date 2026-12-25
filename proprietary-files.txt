@@ -238,7 +238,7 @@ vendor/bin/wmt_launcher
 vendor/bin/wmt_loader
 vendor/etc/init/init.wlan_drv.rc
 vendor/etc/init/init.wmt_drv.rc
--vendor/lib64/libwifi-hal-mtk.so
+vendor/lib64/libwifi-hal-mtk.so
 vendor/lib64/libwifitest.so
 
 # Radio
