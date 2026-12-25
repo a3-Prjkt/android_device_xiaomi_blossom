@@ -126,8 +126,10 @@
         <interface>
             <name>ICameraProvider</name>
             <instance>internal/0</instance>
+            <instance>internal/1</instance>
         </interface>
         <fqname>@2.6::ICameraProvider/internal/0</fqname>
+        <fqname>@2.6::ICameraProvider/internal/1</fqname>
     </hal>
     <hal format="hidl">
         <name>vendor.mediatek.hardware.camera.bgservice</name>

@@ -2,3 +2,10 @@ allow mtk_hal_camera persist_data_file:dir { search };
 
 allow mtk_hal_camera persist_camera_data_file:dir rw_dir_perms;
 allow mtk_hal_camera persist_camera_data_file:file create_file_perms;
+
+# Blossom-specific camera AF device nodes not covered by base sepolicy_vndr
+type MAINAF2_device, dev_type;
+type GAF001AF_device, dev_type;
+
+allow mtk_hal_camera MAINAF2_device:chr_file rw_file_perms;
+allow mtk_hal_camera GAF001AF_device:chr_file rw_file_perms;
