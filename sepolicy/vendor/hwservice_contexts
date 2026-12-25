@@ -3,3 +3,4 @@ com.fingerprints.extension::IFingerprintEngineering                           u:
 com.fingerprints.extension::IFingerprintSensorTest                            u:object_r:hal_fingerprint_hwservice:s0
 com.fingerprints.extension::IFingerprintNavigation                            u:object_r:hal_fingerprint_hwservice:s0
 vendor.focaltech.fingerprint::IFocalFingerprintService       u:object_r:hal_fingerprint_hwservice:s0
+android.hardware.vibrator::IVibrator                          u:object_r:hal_vibrator_hwservice:s0

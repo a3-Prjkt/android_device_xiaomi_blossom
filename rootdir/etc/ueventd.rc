@@ -106,6 +106,9 @@
 /sys/class/leds/red   delay_off      0664  system   system
 /sys/class/leds/blue   delay_on      0664  system   system
 /sys/class/leds/blue   delay_off      0664  system   system
+/sys/class/leds/vibrator   activate   0660   system   system
+/sys/class/leds/vibrator   duration   0660   system   system
+/sys/class/leds/vibrator   state      0660   system   system
 
 #GPIO
 /dev/mtgpio               0600   radio      root

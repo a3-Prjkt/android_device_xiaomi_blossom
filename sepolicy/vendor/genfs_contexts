@@ -2,6 +2,8 @@
 genfscon sysfs /devices/platform/11010000.spi u:object_r:sysfs_fingerprint:s0
 # Leds
 genfscon sysfs /devices/platform/leds-mt65xx/leds/lcd-backlight                           					u:object_r:sysfs_leds:s0
+genfscon sysfs /devices/platform/leds-mt65xx/leds/vibrator                             					u:object_r:sysfs_leds:s0
+genfscon sysfs /sys/class/leds/vibrator                                                 u:object_r:sysfs_leds:s0
 
 # Performance
 genfscon proc /sys/vm/dirty_writeback_centisecs      										u:object_r:proc_vm_dirty:s0
