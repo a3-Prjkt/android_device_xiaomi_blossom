@@ -103,10 +103,7 @@ vendor/lib/libmtcloader.so
 vendor/lib/libmtklimiter_vendor.so
 vendor/lib/libmtkshifter_vendor.so
 vendor/lib/libmtktinyxml.so
-vendor/lib/libpkm.so
 vendor/lib/libsimaka.so
-vendor/lib/libtranslator_mapi_v3.0.so
-vendor/lib/libtranslator_utils.so
 vendor/lib/libverno.so
 vendor/lib/libvolte_core_shr.so
 vendor/lib/libvolte_xdmc_shr.so
@@ -429,7 +426,6 @@ vendor/bin/hw/android.hardware.graphics.allocator@4.0-service-mediatek
 vendor/bin/hw/vendor.mediatek.hardware.gpu@1.0-service
 vendor/etc/init/android.hardware.graphics.allocator@4.0-service-mediatek.rc
 vendor/etc/init/vendor.mediatek.hardware.gpu@1.0-service.rc
-vendor/etc/vintf/manifest/android.hardware.gpu@1.0-service.xml:vendor/etc/vintf/manifest/vendor.mediatek.hardware.gpu@1.0-service.xml
 vendor/etc/meow.cfg
 vendor/lib/egl/egl.cfg
 vendor/lib/egl/libEGL_mtk.so
