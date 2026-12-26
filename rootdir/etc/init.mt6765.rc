@@ -790,9 +790,19 @@ on property:ro.hardware.fp.restartimes=max
 
 
 
-# initialize powerHAL when boot is completed
+# initialize powerHAL and enable zram when boot is completed
 on property:sys.boot_completed=1
     setprop vendor.mediatek.powerhal.init 1
+    swapon_all /vendor/etc/fstab.mt6765
+
+# initialize CPUSet
+on init
+    write /dev/cpuset/foreground/cpus 0-7
+    write /dev/cpuset/foreground/boost/cpus 0-7
+    write /dev/cpuset/background/cpus 0-3
+    write /dev/cpuset/system-background/cpus 4-7
+    write /dev/cpuset/top-app/cpus 0-7
+    write /dev/cpuset/restricted/cpus 2-7
 
 on early-init
     stop statsd
