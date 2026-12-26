@@ -1,4 +1,4 @@
-import /vendor/etc/init/init.connectivity.rc
+import /vendor/etc/init/hw/init.connectivity.rc
 import /vendor/etc/init/init.wmt_drv.rc
 import /vendor/etc/init/init.wlan_drv.rc
 import /vendor/etc/init/hw/init.mt6765.usb.rc
