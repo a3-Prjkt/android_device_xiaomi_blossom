@@ -651,8 +651,6 @@ on boot
     chmod 0664 /dev/stune/top-app/schedtune.prefer_idle
     chown system system /sys/kernel/debug/fpsgo/common/fpsgo_game_enable
     chmod 0664 /sys/kernel/debug/fpsgo/common/fpsgo_game_enable
-    chown system system /proc/fbt_cpu/switch_fbt
-    chmod 0664 /proc/fbt_cpu/switch_fbt
     chown system system /sys/kernel/debug/fpsgo/fstb/fstb_level
     chmod 0664 /sys/kernel/debug/fpsgo/fstb/fstb_level
     chown system system /sys/kernel/debug/fpsgo/fstb/fstb_tune_error_threshold
@@ -667,12 +665,6 @@ on boot
     chmod 0664 /sys/kernel/debug/fpsgo/fstb/fstb_tune_lpp_fps
     chown system system /sys/kernel/debug/fpsgo/fstb/fstb_tune_force_vag
     chmod 0664 /sys/kernel/debug/fpsgo/fstb/fstb_tune_force_vag
-    chown system system /sys/module/fbt_cpu/parameters/floor_bound
-    chmod 0664 /sys/module/fbt_cpu/parameters/floor_bound
-    chown system system /sys/module/fbt_cpu/parameters/kmin
-    chmod 0664 /sys/module/fbt_cpu/parameters/kmin
-    chown system system /proc/fbt_cpu/switch_cpuset
-    chmod 0664 /proc/fbt_cpu/switch_cpuset
     chown system system /proc/perfmgr/boost_ctrl/cpu_ctrl/perfserv_freq
     chmod 0664 /proc/perfmgr/boost_ctrl/cpu_ctrl/perfserv_freq
     chown system system /proc/perfmgr/boost_ctrl/eas_ctrl/perfserv_ta_boost
