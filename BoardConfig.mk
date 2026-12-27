@@ -5,6 +5,9 @@
 
 DEVICE_PATH := device/xiaomi/blossom
 
+# Ignore neverallows
+SELINUX_IGNORE_NEVERALLOWS := true
+
 # APEX
 DEXPREOPT_GENERATE_APEX_IMAGE := true
 

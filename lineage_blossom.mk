@@ -11,21 +11,12 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, device/xiaomi/blossom/device.mk)
 
 # Inherit some common Lineage stuff.
-$(call inherit-product, vendor/kasumi/config/common_full_phone.mk)
+$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
-# include private signing keys
--include vendor/niigo-priv/keys/keys.mk
-
-# Kasumi flags
-KASUMI_INCLUDE_GCGOP := true
-
-# Kasumi reLive flags
-TARGET_EXCLUDE_ADB_ROOT := true
-TARGET_EXCLUDE_LOS_EXTRA_CLI_UTILS := true
 TARGET_SKIP_BACKUPTOOL := true
 
 PRODUCT_DEVICE := blossom
-PRODUCT_NAME := kasumi_blossom
+PRODUCT_NAME := lineage_blossom
 PRODUCT_BRAND := Redmi
 PRODUCT_MANUFACTURER := xiaomi
 
