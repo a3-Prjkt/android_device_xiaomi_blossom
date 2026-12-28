@@ -1,0 +1,30 @@
+From a1917b8e125231ceaf1b3f7cc80e3424dd35afd7 Mon Sep 17 00:00:00 2001
+From: Disconnect0 <forestd.github@gmail.com>
+Date: Mon, 28 Dec 2026 12:00:00 +0800
+Subject: [PATCH] Settings: Add fingerprint success vibration toggle
+
+---
+ res/xml/security_settings_fingerprint.xml | 9 ++++++++-
+ 1 file changed, 8 insertions(+), 1 deletion(-)
+
+diff --git a/res/xml/security_settings_fingerprint.xml b/res/xml/security_settings_fingerprint.xml
+index 804ef88..ef5cb3b 100644
+--- a/res/xml/security_settings_fingerprint.xml
++++ b/res/xml/security_settings_fingerprint.xml
+@@ -16,5 +16,12 @@
+ 
+ <PreferenceScreen
+     xmlns:android="http://schemas.android.com/apk/res/android"
+-    android:title="@string/security_settings_fingerprint_preference_title"/>
++    android:title="@string/security_settings_fingerprint_preference_title">
++
++    <lineageos.preference.SystemSettingSwitchPreference
++        android:key="fingerprint_success_vibrate"
++        android:title="Vibrate on fingerprint success"
++        android:defaultValue="true" />
++
++</PreferenceScreen>
+ 
+-- 
+2.43.0
+
