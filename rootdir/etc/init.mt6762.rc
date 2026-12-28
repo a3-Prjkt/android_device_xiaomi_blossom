@@ -1296,5 +1296,8 @@ service nfc_hal_service /vendor/bin/hw/android.hardware.nfc@1.2-service.sec
     group nfc
 
 # DT2W
-on post-fs-data
+on property:sys.dt2w.enabled=1
     write /proc/tp_gesture 1
+
+on property:sys.dt2w.enabled=0
+    write /proc/tp_gesture 0

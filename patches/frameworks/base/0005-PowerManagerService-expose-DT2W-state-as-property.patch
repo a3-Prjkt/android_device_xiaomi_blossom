@@ -1,0 +1,28 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Disconnect0 <forestd.github@gmail.com>
+Date: Mon, 28 Dec 2026 12:00:00 +0800
+Subject: [PATCH] PowerManagerService: Expose DT2W state as a property
+
+Mirror the double tap to wake setting to sys.dt2w.enabled so that
+init can write the touch panel gesture node on devices whose power
+HAL does not handle it.
+
+Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com>
+---
+ .../java/com/android/server/power/PowerManagerService.java       | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/services/core/java/com/android/server/power/PowerManagerService.java b/services/core/java/com/android/server/power/PowerManagerService.java
+--- a/services/core/java/com/android/server/power/PowerManagerService.java
++++ b/services/core/java/com/android/server/power/PowerManagerService.java
+@@ -1352,6 +1352,7 @@
+             boolean doubleTapWakeEnabled = Settings.Secure.getIntForUser(resolver,
+                     Settings.Secure.DOUBLE_TAP_TO_WAKE, DEFAULT_DOUBLE_TAP_TO_WAKE,
+                             UserHandle.USER_CURRENT) != 0;
++            mSystemProperties.set("sys.dt2w.enabled", doubleTapWakeEnabled ? "1" : "0");
+             if (doubleTapWakeEnabled != mDoubleTapWakeEnabled) {
+                 mDoubleTapWakeEnabled = doubleTapWakeEnabled;
+                 mNativeWrapper.nativeSetFeature(
+-- 
+2.34.1
+
