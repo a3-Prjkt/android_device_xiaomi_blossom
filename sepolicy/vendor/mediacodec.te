@@ -1,0 +1,2 @@
+allow mediacodec sysfs_bus:dir search;
+dontaudit mediacodec exported_dalvik_prop:property_service set;
