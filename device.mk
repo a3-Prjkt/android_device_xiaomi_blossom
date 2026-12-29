@@ -17,38 +17,6 @@ PRODUCT_AAPT_PREBUILT_DPI := xhdpi hdpi
 # Flatten APEXs for performance
 OVERRIDE_TARGET_FLATTEN_APEX := true
 
-<<<<<<< HEAD
-=======
-# HACK: Avoid usb crash
-PRODUCT_DEFAULT_PROPERTY_OVERRIDES := \
-    persist.adb.nonblocking_ffs=0 \
-    ro.adb.nonblocking_ffs=0
-
-# Rootdir
-PRODUCT_PACKAGES += \
-    fstab.mt6765 \
-    fstab.mt6762 \
-    fstab.mt6765_ramdisk \
-    fstab.mt6762_ramdisk \
-    init.blossom.power.rc \
-    init.connectivity.rc \
-    init.modem.rc \
-    init.mt6765.rc \
-    init.mt6762.rc \
-    init.mt6765.usb.rc \
-    init.project.rc \
-    init.sensor_1_0.rc \
-    ueventd.mtk.rc \
-    init.ago.rc \
-    init.mt6765.volte.rc \
-    init.target.rc
-
-# Recovery
-PRODUCT_PACKAGES += \
-    init.recovery.mt6765.rc \
-    init.recovery.mt6762.rc
-
->>>>>>> 52c9851 (blossom: rootdir: Move all performance configurations to separate init)
 # fastbootd
 PRODUCT_PACKAGES += \
     android.hardware.fastboot@1.1-impl.custom \
