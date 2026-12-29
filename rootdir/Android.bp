@@ -77,7 +77,7 @@ prebuilt_etc {
 prebuilt_etc {
     name: "init.blossom.power.rc",
     src: "etc/init.blossom.power.rc",
-    relative_install_path: "init/hw",
+    sub_dir: "init/hw",
     vendor: true,
 }
 

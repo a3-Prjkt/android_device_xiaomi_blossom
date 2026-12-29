@@ -321,6 +321,7 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     init.ago.rc \
+    init.blossom.power.rc \
     init.connectivity.rc \
     init.modem.rc \
     init.mt6762.rc \
