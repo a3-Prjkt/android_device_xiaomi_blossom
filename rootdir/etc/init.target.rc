@@ -1,2 +1,2 @@
-on boot
+on property:init.svc.console=running
     stop console

@@ -329,7 +329,7 @@ PRODUCT_PACKAGES += \
     init.mt6765.usb.rc \
     init.project.rc \
     init.sensor_1_0.rc \
-    init.target.rc7
+    init.target.rc
 
 # Prebuilts - Touch screen (For recovery)
 PRODUCT_COPY_FILES += \
