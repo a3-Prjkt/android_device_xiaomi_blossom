@@ -787,7 +787,8 @@ on property:ro.hardware.fp.restartimes=max
 on property:sys.boot_completed=1
     setprop vendor.mediatek.powerhal.init 1
 
-on early-init
+on property:sys.boot_completed=1
+    # STOP EATING MY BATTERY AFTER 100H OF UPTIME FUCK YOU
     stop statsd
 
 service vendor.charger /system/bin/charger
